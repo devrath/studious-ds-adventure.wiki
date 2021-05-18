@@ -9,5 +9,3 @@
 * The `top node` is called a `root`. The `root` has two elements called `children`
 * The nodes at the bottom don't have any children. We refer to these nodes as the `leaf nodes`
 * This tree structure, we are describing is called as `binary tree`
-
-## Applications of trees

@@ -1,4 +1,3 @@
-### What are trees 
 <p align="center">
 <img width="600" height="400" src="https://github.com/devrath/studious-ds-adventure/blob/main/Images/trees_intro.png">
 </p>

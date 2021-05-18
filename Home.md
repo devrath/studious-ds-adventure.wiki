@@ -1,1 +1,3 @@
-Welcome to the studious-ds-adventure wiki!
+| **````TREES````** |
+| ----------------- |
+| [What are Trees](https://github.com/devrath/studious-ds-adventure/wiki/What-are-Trees) |

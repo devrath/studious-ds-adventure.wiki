@@ -1,3 +1,7 @@
+| **````ARRAYS````** |
+| ----------------- |
+| [What are Arrays](https://github.com/devrath/studious-ds-adventure/wiki/What-are-arrays) |
+
 | **````TREES````** |
 | ----------------- |
 | [What are Trees](https://github.com/devrath/studious-ds-adventure/wiki/What-are-Trees) |

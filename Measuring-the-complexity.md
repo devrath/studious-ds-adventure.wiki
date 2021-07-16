@@ -25,6 +25,21 @@
   * `Accessing an element` in an `array` is fast but if you want to constantly `remove` an element from an `array` or add an element to an array, it can be `expensive` since constantly we have to `resize the array`.
   * So if our task involves constantly removing and adding an element, we need to use a `linkedlist` But the catch here is accessing the element from a `linked list` is slow
 
+### `Measuring the SPACE complexity`
+* Measuring the space complexity is a bit different, Consider the program 
+```kotlin
+fun printData(inputData : IntArray){ 
+    // Space Complexity = O(n)
+    var newCopiedData : IntArray = inputData
+
+    // Space Complexity = O(1)
+    for(input in inputData){
+      println("Data$input")
+    }
+}
+```
+* So while calculating the space complexity, We ignore the value that is passed as a parameter into a function, And we consider additional space allocated in the function, Based on the space allocated we calculate the complexity.
+
 
 ## `Measuring O(1)` - Constant time
 * Consider the snipped below where we print a value to the screen. 

@@ -9,7 +9,7 @@
 | [Constant time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-o1---constant-time) | O(1) |
 | [Linear time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-on---linear-time) | O(n) |
 | [Quadratic time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-on2---quadratic-time) | O(n2) |
-| [Logarithmic time]() | O(logn) |
+| [Logarithmic time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-ologn---logarithmic-time) | O(logn) |
 | [Exponential time]() | O(2^n) |
 
 

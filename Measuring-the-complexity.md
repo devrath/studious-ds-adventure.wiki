@@ -36,6 +36,10 @@ fun printData(inputData : IntArray){
 * _**`The time complexity increases constantly as the size of the input increases`**_
 
 
-
+## `Measuring O(n)` - Linear time
+* _**`The time complexity increases Linearly as the size of the input increases`**_
+* Consider a for loop and in each iteration, we are printing a value. Now if the loop maximum size is `5` then there are `five` iterations and if the loop size is `n` thus there are `n` iterations.
+* Consider there are `2 for loops` in a function from a single input then, its `n+n`, finally the result is `n`
+* Consider there are `2 for loops` in a function and this time there are 2 inputs to functions then, its `m+n`, still finally the result is `n`
 
 

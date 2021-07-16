@@ -9,7 +9,8 @@
 | [Constant time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-o1---constant-time) | O(1) |
 | [Linear time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-on---linear-time) | O(n) |
 | [Quadratic time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-on2---quadratic-time) | O(n2) |
-
+| [Logarithmic time]() | O(logn) |
+| [Exponential time]() | O(2^n) |
 
 
 ## Measuring the complexity
@@ -62,4 +63,5 @@ fun printData(inputData : IntArray){
 * Once classic example for this is the `linear search` and `binary search` comparison. 
 * Say there is a collection of numbers from `1 to 10`. The number `10` is at the end. Now we need to find the number 10. If we use a linear search strategy maximum of 10 iterations but if we use the binary search strategy, on every iteration the collection is reduced by half meaning time to calculate the item reduces continuously, we can binary search has logarithmic time complexity.
 
- 
+## `Measuring O(2^n)` - Exponential time 
+* This is exactly opposite to the constant time and should be avoided at all costs.

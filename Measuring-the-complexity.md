@@ -42,4 +42,4 @@ fun printData(inputData : IntArray){
 * Consider there are `2 for loops` in a function from a single input then, its `n+n`, finally the result is `n`
 * Consider there are `2 for loops` in a function and this time there are 2 inputs to functions then, its `m+n`, still finally the result is `n`
 
-
+## `Measuring O(n2)` - Quadratic time

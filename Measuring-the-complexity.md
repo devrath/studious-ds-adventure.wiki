@@ -16,3 +16,24 @@
   * So if our task involves constantly removing and adding an element, we need to use a `linkedlist` But the catch here is accessing the element from a `linked list` is slow
 
 
+## `Measuring Big-O`
+* Consider the snipped below where we print a value to the screen. 
+* Here the time complexity is `O(1)`
+```kotlin
+fun printData(inputData : IntArray){
+        System.out.println("Data"+inputData[0])
+}
+```
+* If there are two print statements, Still the time complexity is `O(1)`
+* This is because since we use an array and we are accessing it by index, it uses a constant amount of time 
+```kotlin
+fun printData(inputData : IntArray){
+        System.out.println("Data"+inputData[0])
+        System.out.println("Data"+inputData[1])
+}
+```
+
+
+
+
+

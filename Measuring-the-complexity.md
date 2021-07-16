@@ -52,3 +52,14 @@ fun printData(inputData : IntArray){
 * Consider there are `2 for loops` in a function and this time there are 2 inputs to functions then, its `m+n`, still finally the result is `n`
 
 ## `Measuring O(n2)` - Quadratic time
+* Consider we have a function that is having one input parameter of collection, now for this collection say we have nested loops 
+* Here the time complexity will be **`n*n`= `n2`**
+* If there are three nested loops then the complexity will be **`n*n*n`= `n3`**
+
+## `Measuring O(logn)` - Logarithmic time
+* When we compare `logarithmic growth` with `linear growth`, we can see that `linear growth` grows at the same rate, but the `logarithmic growth` slows down at some point.
+* An algorithm that runs in `logarithmic time` is more efficient and scalable than an algorithm that runs in `quadratic` or `linear` time.
+* Once classic example for this is the `linear search` and `binary search` comparison. 
+* Say there is a collection of numbers from `1 to 10`. The number `10` is at the end. Now we need to find the number 10. If we use a linear search strategy maximum of 10 iterations but if we use the binary search strategy, on every iteration the collection is reduced by half meaning time to calculate the item reduces continuously, we can binary search has logarithmic time complexity.
+
+ 

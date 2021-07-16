@@ -16,7 +16,7 @@
   * So if our task involves constantly removing and adding an element, we need to use a `linkedlist` But the catch here is accessing the element from a `linked list` is slow
 
 
-## `Measuring O(1)`
+## `Measuring O(1)` - Constant time
 * Consider the snipped below where we print a value to the screen. 
 * Here the time complexity is `O(1)`
 ```kotlin
@@ -33,7 +33,7 @@ fun printData(inputData : IntArray){
 }
 ```
 * We are just trying to get the approximate amount of time and not the exact time since the execution time differs from system to system.
-
+* _**`The time complexity increases constantly as the size of the input increases`**_
 
 
 

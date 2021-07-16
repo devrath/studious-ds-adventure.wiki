@@ -3,6 +3,15 @@
 </p>
 
 
+| **`Contents`** | Notation |
+| -------------- | -------- |
+| [Measuring the complexity]() | |
+| [Constant time]() | O(1) |
+| [Linear time]() | O(n) |
+| [Quadratic time]() | O(n2) |
+
+
+
 ## Measuring the complexity
 * Time and space complexity is measured using the `Big-O` notation.
 * Sometimes we can improve time `complexity` by the `trading off` with `space complexity` and vice-versa.

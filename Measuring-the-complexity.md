@@ -5,10 +5,10 @@
 
 | **`Contents`** | Notation |
 | -------------- | -------- |
-| [Measuring the complexity]() | |
-| [Constant time]() | O(1) |
-| [Linear time]() | O(n) |
-| [Quadratic time]() | O(n2) |
+| [Measuring the complexity](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-the-complexity) | |
+| [Constant time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-o1---constant-time) | O(1) |
+| [Linear time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-on---linear-time) | O(n) |
+| [Quadratic time](https://github.com/devrath/studious-ds-adventure/wiki/Measuring-the-complexity#measuring-on2---quadratic-time) | O(n2) |
 
 
 

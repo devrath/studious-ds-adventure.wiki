@@ -32,6 +32,8 @@ fun printData(inputData : IntArray){
         System.out.println("Data"+inputData[1])
 }
 ```
+* We are just trying to get the approximate amount of time and not the exact time since the execution time differs from system to system.
+
 
 
 

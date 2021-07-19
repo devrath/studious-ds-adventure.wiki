@@ -22,13 +22,3 @@
   * **Deletion at the end of linked list** -------> Run time complexity is -----> **`O(n)`**
   * **Deletion at the begining of linked list** --> Run time complexity is -----> **`O(1)`**
   * **Deletion at the middle of linked list** ----> Run time complexity is -----> **`O(n)`**
-
-
-## How to insert an item at the end of the linked list 
-* _**Create a new node and point the tail reference to this newly created node**_
-  * Create a new node
-  * Get the last node and store the reference `end node reference` and keep it somewhere
-  * Make the `end node reference`
-  * Make the `tail reference` to the new node
-* Finally point the end reference to the new node 
-

@@ -6,7 +6,7 @@
 * We can consider stacks as part of arranging books one by one, once we keep adding books and complete adding, now if we want to remove it we have to traverse from the top and if we want to reach the bottom book, we need to remove all the books on the top one by one and reach the bottom.
 * Thus they are called `LIFO - Last In First Out` data structures.
 
-### `Stacks are like a wrapper around a linked list or an array that helps us perform various operations by storing and accessing the objects`
+### _`Stacks are like a wrapper around a linked list or an array that helps us perform various operations by storing and accessing the objects`_
 
 ## Real-world usages of stacks
 * It helps to implement undo mechanism

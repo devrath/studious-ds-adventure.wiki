@@ -6,8 +6,11 @@
 | [**`Types of operations`**](https://github.com/devrath/studious-ds-adventure/wiki/Stacks#types-of-operations) |
 | [**`Time Complexity of operations`**](https://github.com/devrath/studious-ds-adventure/wiki/Stacks#time-complexity-of-operations---all-operations-of-stack-run-in-constant-time) |
 
+| **`Programs on Stack`** |
+| ----------------------- |
+| [**`Stacks - perform getmin in O(1) operation`**](https://github.com/devrath/studious-ds-adventure/wiki/Stacks---perform-getmin-in-O(1)-operation) |
 
-***
+
 
 
 ## About Stacks

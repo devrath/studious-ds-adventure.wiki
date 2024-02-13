@@ -1,0 +1,1 @@
+Hash Tables are used for **very fast** `insertion` and `retrieval` of data 

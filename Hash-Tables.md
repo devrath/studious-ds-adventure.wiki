@@ -24,7 +24,15 @@
 
 * Hashing is a way to map the 🔑 of any type whether it's a `string` or any other object to a random position in the memory.
 * If we can do that we will be able to map that key to the corresponding array index.
-* Basically a `Hash function` is responsible for mapping a key to an address.
+* A `Hash function` is responsible for mapping a key to an address.
+* The hash function maps to a slot of the array.
+
+## `Collision`
+When we pass the key to a `hash generating function` and it gives back a key that is already mapped to another object, We say `collision` has occurred.
+
+### `Ways to resolve collision`
+#### `Chaining`
+#### `Open Addressing`
 
 
 

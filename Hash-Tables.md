@@ -31,8 +31,8 @@
 When we pass the key to a `hash generating function` and it gives back a key that is already mapped to another object, We say `collision` has occurred.
 
 ### `Ways to resolve collision`
-#### `Chaining`
-#### `Open Addressing`
+#### `(a)`-`Chaining`
+#### `(b)`-`Open Addressing`
 
 
 

@@ -1,4 +1,4 @@
-<div align="left">
+<div align="center">
   <img src="https://github.com/devrath/studious-ds-adventure/assets/1456191/dd5aba98-2801-4324-9710-383a38cb834e" 
        alt="Hash Table" 
        width="400" 

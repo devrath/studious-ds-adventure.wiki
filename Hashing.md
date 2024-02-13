@@ -41,6 +41,7 @@ When we pass the key to a `hash generating function` and it gives back a key tha
        alt="Hash Table" 
        width="574">
 </div>
+
 * Here we use a mathematical formula (It can be anything), Now let's say it gives a key as an integer.
 * We again use the same operation (`key` **%** `Size-of-array`) = `Remainder`.
 * And in the place of `remainder` at that address, We store the value.

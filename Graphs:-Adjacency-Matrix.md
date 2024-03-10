@@ -10,6 +10,7 @@
 ## `Operations of adjacency matrix`
 ### `Operation`->`Adding a Node`
 <img width="532" alt="Screenshot 2024-03-10 at 8 09 24 PM" src="https://github.com/devrath/studious-ds-adventure/assets/1456191/405c21df-8f6e-49dd-a89a-d13f66da1275">
+
 * Here we create a new matrix with one extra row and one extra column.
 * Then copy all the elements from the old matrix to a new matrix.
 * There are `n-items` and add operation is `n2`.

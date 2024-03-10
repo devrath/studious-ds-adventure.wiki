@@ -33,14 +33,17 @@
 * Adding the edge is also O(1).
 
 ### `Operation`->`Removing an Edge`
-.* Removing the edge is also O(1).
+* Removing the edge is also O(1).
 
 ### `Operation`->`Finding all the nodes adjacent to a node or the nodes that are directly connected to that node`
 <img width="463" alt="Screenshot 2024-03-10 at 8 36 59 PM" src="https://github.com/devrath/studious-ds-adventure/assets/1456191/e0333781-cba5-44a4-9b6e-5f9eb240e211">
 
-* First we will use the `HashTable` to find the index of the `Alice` which is 3
+* First we will use the `HashTable` to find the index of the `Alice` which is 3.
 * Then we check every item in this row to find the connected nodes.
+* So finding the neighbors runs in O(V).
 
+## `Complexities reference`
+<img width="289" alt="Screenshot 2024-03-10 at 8 56 44 PM" src="https://github.com/devrath/studious-ds-adventure/assets/1456191/c34c7975-baad-4418-b756-769bb490a083">
 
 ## `Problems with Adjacency Matrix`
 * The problem with adjacent matric is the size needed to allocate the nodes.

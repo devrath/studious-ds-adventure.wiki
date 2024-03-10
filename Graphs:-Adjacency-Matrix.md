@@ -4,6 +4,7 @@
 
 ## `How the connections are represented`
 <img width="442" alt="Screenshot 2024-03-10 at 7 24 08 PM" src="https://github.com/devrath/studious-ds-adventure/assets/1456191/9581369e-6cd7-4b8a-aeb1-c37dc262070b">
+
 * Here `John` is connected to `Mary`,`Bob`, and `Alice`.
 * Adjacency matric is easy to implement. All we need is a 2-dimensional array.
 

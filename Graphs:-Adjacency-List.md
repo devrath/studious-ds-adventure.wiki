@@ -8,7 +8,7 @@
 
 ## `Space efficiency`
 * We are storing only the edges that exist, so this is more space-efficient than the matrix.
-* We have `V` vertices and if `E` represent the number of edges. The space complexity of the graph is `(V+E)`.
+* We have `V` vertices and if `E` represents the number of edges. The space complexity of the graph is `(V+E)`.
 
 ## `A Dense Graph`
 
@@ -21,4 +21,24 @@ E = V * (V-1) = V2-V = V2
 ```
 ## `Time Complexities`
 ### `Adding a new node`
-* This just involves adding a element to the list.
+* This just involves adding an element to the list.
+* Complexity `O(1)`
+
+### `Removing a new node`
+* Here there are two steps
+  * Delete the node.
+  * Also remove all the usages of it, For which other nodes are connected to it. So we will iterate the array and in each array, we visit individual nodes in the list and remove them.
+* Iterating the array --> There are `n` items --> The complexity is `O(V)`.
+* In each iteration, We need to remove the target node from each linked list. So if the graph has `E` edges there are `E` nodes across all the linked lists.
+* Time complexity is `O(E+V)`
+* In a dense graph --> `O(V2)`
+
+
+
+
+
+
+
+
+
+
